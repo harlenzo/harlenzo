@@ -9,6 +9,8 @@
  
 ${\color{#67466c}\text{◞ \  ꒰Enzo ݁ ˖Ი𐑼⋆ Yume   ♱ }}$
 
+${\color{#67466c}\text{ .✦ ݁˖INFP⊹ ࣪ ˖}}$
+
 ${\color{#67466c}\text{ .✦ ݁˖She ݁. ݁her ♡  ݁6/10⊹ ࣪ ˖}}$
 
 </div>
